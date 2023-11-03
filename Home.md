@@ -1,6 +1,7 @@
 Welcome to the L3-Game wiki!
 What is the game: 'Samurai Fighter', is a two player fighting game in which players must attack each other with swords to lower the other players HP. Both players can run around and jump to avoid or chase each other. When a player depletes the other players HP to 0 they get a point and the next round starts. There can be up to 3 rounds. The Aim of the game is to gain 2 points before the other player, doing so will make you the winner.
 
+
 Controls:
 
 Player 1:
@@ -15,6 +16,57 @@ right arrow key - move right
 up arrow key - jump
 space key - attack
 
+
+Variables and constants:
+
+player1Xsource, player1Ysource, player1Wsource, player1Hsource, player1Xpos, player1Ypos, player1Xspeed, player1Yspeed, PLAYER1_WIDTH, PLAYER1_HEIGHT
+
+player2Xsource, player2Ysource, player2Wsource, player2Hsource, player2Xpos, player2Ypos, player2Xspeed, player2Yspeed, PLAYER2_WIDTH, PLAYER2_HEIGHT
+
+attack1Xpos, attack1Ypos, ATTACK1_WIDTH, ATTACK1_HEIGHT
+
+attack2Xpos, attack2Ypos, ATTACK2_WIDTH, ATTACK2_HEIGHT
+
+health1Xpos, health1Ypos, HEALTH1_WIDTH, HEALTH1_HEIGHT
+
+healthloss1Xpos, healthloss1Ypos, HEALTHLOSS1_WIDTH, HEALTHLOSS1_HEIGHT
+
+health2Xpos, health2Ypos, HEALTH2_WIDTH, HEALTH2_HEIGHT
+
+healthloss2Xpos, healthloss2Ypos, HEALTHLOSS2_WIDTH, HEALTHLOSS2_HEIGHT
+
+centerboxXpos, centerboxYpos, CENTERBOX_WIDTH, CENTERBOX_HEIGHT
+
+D_KEY, A_KEY, W_KEY, SPACE_KEY
+
+RIGHT_KEY, LEFT_KEY, UP_KEY, DOWN_KEY
+
+dKeyPressed, aKeyPressed, wKeyPressed, spaceKeyPressed
+
+rightKeyPressed, leftKeyPressed, upKeyPressed, downKeyPressed
+
+background
+        
+winbox
+        
+point1icon
+        
+point2icon
+      
+attack1
+    
+attack2
+       
+round
+
+point1
+point2
+
+winner
+gameRun
+
+framesElapsed
+framesHold
 
 
 Describing 2 relevant implications:

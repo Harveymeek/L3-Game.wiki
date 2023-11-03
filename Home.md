@@ -1,4 +1,5 @@
 Welcome to the L3-Game wiki!
+
 What is the game: 'Samurai Fighter', is a two player fighting game in which players must attack each other with swords to lower the other players HP. Both players can run around and jump to avoid or chase each other. When a player depletes the other players HP to 0 they get a point and the next round starts. There can be up to 3 rounds. The Aim of the game is to gain 2 points before the other player, doing so will make you the winner.
 
 

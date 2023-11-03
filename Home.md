@@ -69,6 +69,39 @@ framesElapsed
 framesHold
 
 
+Functions:
+
+Functions:
+
+Mainloop // runs 60times per second basic runs game
+
+//if gameRun == true then run all functions inside it
+
+// if gameRun is false then display final score and player who won
+
+playerMove
+
+// if keypressed == true (eg left_key)
+
+Then change playerXpos by playerXspeed
+
+// same applies for vertrical movement by playerYpos and player Yspeed changes needed
+
+spriteAnimate
+
+colorText
+
+// draws text gets msg,x,y,f,c,
+
+drawImg
+
+// draws imgs on canvas gets src,x,y,w,h
+
+colorRect
+
+// draws rectangles gets x,y,w,h,c,
+
+
 Describing 2 relevant implications:
 
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.
